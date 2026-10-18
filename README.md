@@ -38,7 +38,7 @@ As I progress, I will update each item from **[ ] to [x]**.
 - [x] HTML
 - [x] CSS
 - [x] Basic JavaScript
-- [ ] Responsive Design
+- [x] Responsive Design
 - [ ] DOM Manipulation
 - [ ] Event Handling
 - [x] Understanding HTTP
