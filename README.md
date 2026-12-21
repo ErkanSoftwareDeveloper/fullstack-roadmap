@@ -1,16 +1,14 @@
-# fullstack_roadmap
-A repository for becoming a Full Stack Developer (notes and more)
+# Full-stack development notes
 
+I use this checklist to keep track of what I’ve tried and what I still want to explore.
 
-# Full Stack Developer Roadmap
+## Projects
 
-This repository tracks my journey to becoming a Full Stack Developer.  
-Below is an organized checklist of everything I plan to learn.  
-As I progress, I will update each item from **[ ] to [x]**.
+- [StatusNest](https://github.com/ErkanSoftwareDeveloper/statusnest) — background jobs with Celery and Redis, database migrations and incident tracking.
+- [Personal Finance Manager](https://github.com/ErkanSoftwareDeveloper/personal-finance-manager) — a FastAPI service with SQLAlchemy and MySQL.
+- [StoryWhiteBlue](https://github.com/ErkanSoftwareDeveloper/Stories) — a Markdown publishing workflow with automated checks for generated pages.
 
----
-
-## 🌟 1. Core Programming & Algorithms
+## 1. Core Programming & Algorithms
 - [ ] Master a programming language (Python / JavaScript / Java / C#)
 - [x] Data Structures
   - [x] Arrays
@@ -30,11 +28,9 @@ As I progress, I will update each item from **[ ] to [x]**.
   - [x] Java Basic
   - [x] C# Basic
   - [x] Unity 3D Basic
-        
 
----
 
-## 🌟 2. Web Development Fundamentals
+## 2. Web Development Fundamentals
 - [x] HTML
 - [x] CSS
 - [x] Basic JavaScript
@@ -45,9 +41,7 @@ As I progress, I will update each item from **[ ] to [x]**.
 - [x] Understanding REST APIs
 - [x] JSON / XML
 
----
-
-## 🌟 3. Modern Frontend Technologies
+## 3. Modern Frontend Technologies
 - [ ] Learn React
 - [x] Understanding components
 - [ ] Learn React Hooks
@@ -59,14 +53,11 @@ As I progress, I will update each item from **[ ] to [x]**.
   - [ ] Jest
   - [ ] React Testing Library
 
----
-
-## 🌟 4. Backend & Database
-- [ ] Choose a backend technology
-  - [x] Node.js + Express
-  - OR
-  - [ ] Django / Flask
-  - [ ] Spring Boot (optional)
+## 4. Backend & Database
+- [x] Python with FastAPI
+- [x] Node.js with Express
+- [ ] Django or Flask
+- [ ] Spring Boot (optional)
 - [x] Build REST APIs
 - [ ] Authentication & Authorization
   - [x] JWT
@@ -74,35 +65,30 @@ As I progress, I will update each item from **[ ] to [x]**.
 - [x] Databases (Basic)
   - [x] SQL (MySQL or PostgreSQL)
   - [ ] NoSQL (MongoDB)
-- [x] Learn an ORM (connect DB to Python)
-- [ ] Use an ORM (Mongoose / Prisma / Sequelize / Django ORM)
+- [x] Use SQLAlchemy to map Python objects to database tables
+- [ ] Try another ORM (Prisma, Sequelize or Django ORM)
 
----
-
-## 🌟 5. DevOps & Deployment
+## 5. DevOps & Deployment
 - [x] Learn Git
 - [x] GitHub workflow
 - [x] Docker basics
 - [x] CI/CD
   - [x] GitHub Actions
+- [x] Schedule background tasks with Celery and Redis
 - [ ] Deployment platforms
   - [x] Vercel
   - [x] Render
   - [ ] AWS / GCP (optional)
 
----
-
-## 🌟 6. Testing & Code Quality
-- [x] Unit Testing (PyTest / Jest / JUnit)
+## 6. Testing & Code Quality
+- [x] Unit Testing (pytest / Jest / JUnit)
 - [ ] Integration Testing
 - [ ] Understand TDD (Test Driven Development)
 - [ ] Code Formatting & Linting
   - [ ] ESLint
   - [ ] Prettier
 
----
-
-## 🌟 7. Version Control & Team Collaboration
+## 7. Version Control & Team Collaboration
 - [x] Learn Git branching strategies
 - [x] Create pull requests
 - [x] Code reviews
@@ -110,24 +96,15 @@ As I progress, I will update each item from **[ ] to [x]**.
   - [x] GitHub Issues
   - [ ] Jira (optional)
 
----
-
-## 🌟 8. Cloud & Modern Architectures
+## 8. Cloud & Modern Architectures
 - [x] Cloud basics (AWS / GCP / Azure)
 - [ ] Serverless architecture
 - [ ] Microservices (advanced)
 - [ ] Message Queues (Kafka / RabbitMQ)
 - [ ] GraphQL (optional)
 
----
-
-## 🌟 9. Soft Skills & Work Habits
+## 9. Soft Skills & Work Habits
 - [x] Problem-solving skills
 - [x] Teamwork & communication
 - [x] Clean code practices
 - [x] Basic system design understanding
-
----
-
-# 📌 Notes
-I will always try to learn new things and be open to new Technology.
